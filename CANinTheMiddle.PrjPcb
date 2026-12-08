@@ -457,13 +457,34 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=UCFEXRPG
 
-[Parameter1]
-Name=Revision
-Value=1.0
+[Document25]
+DocumentPath=CANinTheMiddle.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=SFUNODER
 
-[Parameter2]
+[GeneratedDocument1]
+DocumentPath=Project Outputs for CANinTheMiddle\Design Rule Check - CANinTheMiddle.html
+DItemRevisionGUID=
+
+[Parameter1]
 Name=DateDrawn
 Value=07-12-26
+
+[Parameter2]
+Name=Revision
+Value=1.0
 
 [Configuration1]
 Name=Sources
